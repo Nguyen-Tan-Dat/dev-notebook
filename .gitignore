@@ -1,11 +1,21 @@
-# Obsidian
+# Obsidian: trạng thái giao diện và dữ liệu khôi phục cục bộ
 .obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
 .obsidian/cache
+.obsidian/graph.json
+.obsidian/backlink.json
+.obsidian/recovery.json
 .trash/
 
-# OS
+# Hệ điều hành
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Logs
+# Log và bí mật cục bộ
 *.log
+.env
+.env.*
+!.env.example
+!.env.sample
